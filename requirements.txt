@@ -1,0 +1,10 @@
+gymnasium
+stable-baselines3
+torch
+numpy
+matplotlib
+chromadb
+fpdf
+openai          # notebooks 03, 04, 07 — requires OPENAI_API_KEY
+anthropic       # notebook 05 — requires ANTHROPIC_API_KEY
+transformers    # notebook 06 — HuggingFace Llama 3
